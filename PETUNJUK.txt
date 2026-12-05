@@ -1,0 +1,16 @@
+PAINT MASTER TBKR
+
+CARA MEMBUKA:
+1. Ekstrak file ZIP.
+2. Untuk uji coba sederhana, buka index.html di browser.
+3. Agar bisa dipasang seperti aplikasi dan mendukung mode offline, unggah seluruh isi folder ke hosting HTTPS (misalnya GitHub Pages atau hosting sekolah).
+4. Buka alamat HTTPS tersebut dari Chrome Android atau Safari iPhone.
+5. Android: menu browser > Tambahkan ke layar utama / Install app.
+   iPhone: tombol Share > Add to Home Screen.
+
+CATATAN:
+- Aplikasi ini responsif untuk HP, tablet, dan laptop.
+- Progres tersimpan di browser/perangkat yang digunakan (localStorage), bukan tersinkron antargawai.
+- Belum memiliki login guru/siswa, server, multiplayer, atau leaderboard kelas.
+- Simulasi spray gun bersifat edukatif. Pengaturan nyata harus mengikuti TDS/SDS bahan dan petunjuk produsen alat.
+- Gunakan prosedur K3 profesional saat praktik pengecatan.
